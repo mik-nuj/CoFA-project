@@ -15,10 +15,68 @@
   <meta name="twitter:title" content="CoFA: Cross-Conditioned Force-Action Flows">
   <meta name="twitter:description" content="Separate action and future-F/T flows, coupled throughout generation.">
   <meta name="citation_title" content="Cross-Conditioned Force-Action Flows for Contact-Rich Manipulation">
-  <!-- Publication year, venue, arXiv ID, and canonical URL are intentionally not inferred from the AAAI submission template. -->
+  <meta name="citation_author" content="Yejun Kim">
+  <meta name="citation_author" content="Sunyub Kim">
+  <meta name="citation_author" content="Chanyong Heo">
+  <meta name="citation_author" content="Yusung Kim">
+  <meta name="citation_conference_title" content="Forty-First AAAI Conference on Artificial Intelligence">
+  <meta name="citation_publication_date" content="2027">
+  <link rel="canonical" href="https://mik-nuj.github.io/CoFA-project/">
+  <meta property="og:url" content="https://mik-nuj.github.io/CoFA-project/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23214c8d'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='39' font-weight='700' text-anchor='middle' fill='white'%3EC%3C/text%3E%3C/svg%3E">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Cross-Conditioned Force-Action Flows for Contact-Rich Manipulation", "name": "CoFA", "about": ["Contact-rich manipulation", "Force/torque sensing", "Flow matching"]}
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Cross-Conditioned Force-Action Flows for Contact-Rich Manipulation",
+    "name": "Cross-Conditioned Force-Action Flows for Contact-Rich Manipulation",
+    "about": [
+      "Contact-rich manipulation",
+      "Force/torque sensing",
+      "Flow matching"
+    ],
+    "alternateName": "CoFA",
+    "url": "https://mik-nuj.github.io/CoFA-project/",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Yejun Kim",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sungkyunkwan University"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Sunyub Kim",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sungkyunkwan University"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Chanyong Heo",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sungkyunkwan University"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Yusung Kim",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sungkyunkwan University"
+        }
+      }
+    ],
+    "isPartOf": {
+      "@type": "PublicationVolume",
+      "name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "datePublished": "2027"
+    }
+  }
   </script>
   <style>
     /* Self-contained styles: this file can replace the template's index.html without new CSS/JS dependencies. */
@@ -37,7 +95,37 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
     @media print{.site-nav,.publication-links,.text-button,.figure-dialog,.copy-button{display:none!important}.section{padding:25px 0;break-inside:avoid}.hero{padding-top:10px}.container{width:100%}.task-grid{grid-template-columns:1fr 1fr}.table-wrap{overflow:visible}.footer{font-size:10px}}
 
-    .submission-label{display:inline-block;color:var(--muted);font-size:14px;letter-spacing:.025em;margin:1px 0 2px}
+    .publication-authors{font-size:19px;font-weight:600;gap:4px 23px;line-height:1.5}
+    .publication-authors > span{white-space:nowrap}
+    .publication-authors sup,.affiliation sup,.author-note sup{color:var(--blue);font-weight:700;font-size:.7em;vertical-align:super;line-height:0}
+    .affiliation{line-height:1.55;margin:10px auto 0}
+    .affiliation .departments{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 22px;font-size:14px}
+    .affiliation .university{display:block;margin-top:3px;color:var(--ink);font-weight:600;font-size:16px}
+    .author-note{font-size:12px;color:var(--muted);line-height:1.5;margin:4px 0 0}
+    .bibtex-header{flex-wrap:wrap;gap:14px}
+    .bibtex-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+    .bibtex-actions .button{font-size:13px;min-height:40px}
+    .citation-panel{max-width:940px}
+    .citation-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}
+    .citation-panel .citation-note{font-size:14px;margin:8px 0 0}
+    .clipboard-status{font-size:13px;color:var(--blue);margin-top:10px}
+    .clipboard-status:empty{display:none}
+    .footer .project-credit{flex-shrink:0}
+    @media(max-width:800px){
+      .affiliation .departments{flex-direction:column}
+      .publication-authors{font-size:17px;gap:5px 16px}
+    }
+    @media(max-width:570px){
+      .publication-authors{display:grid;grid-template-columns:auto auto;gap:5px 22px;font-size:16px}
+      .affiliation .departments{font-size:13px;line-height:1.45;gap:3px;text-wrap:balance}
+      .affiliation .university{font-size:15px;margin-top:6px}
+      .publication-title{text-wrap:balance}
+      .hero .publication-links{gap:8px}
+      .hero .button{padding:9px 12px;font-size:13px}
+      .citation-panel pre{font-size:12px;line-height:1.65}
+      .bibtex-header{align-items:flex-start;flex-direction:column}
+    }
+    @media print{.bibtex-actions,.clipboard-status{display:none!important}}
     .task-comparisons{display:grid;gap:30px}.task-comparison{border:1px solid var(--line);border-radius:12px;background:#fff;padding:24px}.task-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:17px}.task-heading h3{font-size:23px}.task-heading p{color:var(--muted);font-size:13px;max-width:590px}.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.video-cell{min-width:0;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff}.video-cell.ours{border-color:#829fca}.video-heading{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:13px 14px;line-height:1.4}.video-heading h4{margin:0;font-size:14px;font-weight:700}.video-heading .model-result{font-size:11px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}.video-cell.ours .video-heading{background:var(--blue-soft);color:var(--blue)}.video-cell.ours .model-result{color:var(--blue)}.video-stage{width:100%;aspect-ratio:9/16;background:#f3f5f8;position:relative;border-top:1px solid var(--line);overflow:hidden}.video-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#607188}.video-placeholder svg{width:40px;height:40px;padding:11px;border:1px solid #bac6d5;border-radius:50%;color:#687a91}.video-placeholder span{font-size:12px}.video-stage video{display:block;width:100%;height:100%;object-fit:contain;background:#101820}.video-caption{font-size:12px;color:var(--muted);padding:10px 13px;line-height:1.6}.task-illustration{margin-top:14px;border-top:1px solid var(--line)}.task-illustration summary{font-size:12px;color:var(--muted);padding-top:13px;cursor:pointer}.task-illustration figure{max-width:850px;margin:14px auto 0}.task-illustration img{width:100%}.task-illustration figcaption{font-size:11px;color:var(--muted);margin-top:7px}
     @media(max-width:800px){.task-comparison{padding:18px}.task-heading{display:block}.task-heading p{margin-top:9px}.video-grid{gap:10px}.video-heading{padding:10px;display:block}.video-heading .model-result{display:block;margin-top:4px}}
     @media(max-width:640px){.video-grid{grid-template-columns:1fr}.task-comparisons{gap:22px}.task-comparison{padding:16px}.task-heading h3{font-size:21px}.video-heading{display:flex;align-items:center;padding:12px 14px}.video-heading .model-result{margin-top:0}.video-placeholder svg{width:44px;height:44px}.video-placeholder span{font-size:13px}}
@@ -106,35 +194,40 @@
   </style>
 </head>
 <body>
-<!--
-COFA ANONYMOUS PAGE / 익명 페이지 수정 안내
-- 저자, 소속, 연락처, 개인 저장소, 저자 메타데이터와 BibTeX를 포함하지 않습니다.
-- 논문 그림은 HTML에 내장되어 있습니다. 기명 PDF는 배포 묶음에서 제외했습니다.
-- PAGE_CONFIG.paperUrl에는 확인된 익명 논문 파일만 연결하세요. 기본값은 비어 있습니다.
-- 결과 표와 그래프는 논문의 전체 모델을 표시합니다. 대표 시연은 페이지 맨 아래에 있습니다.
-- 영상은 기본 4개 작업 × 3개 모델(12칸), Dark/Height는 USB·BNC의 CoFA 성공 시연(4칸), 총 16칸입니다.
-- 아래 PAGE_CONFIG.videos의 src에 상대 경로를 입력하면 해당 빈칸이 영상으로 바뀝니다.
-- 기존 배포에 기명 PDF/개인 링크가 남아 있다면 별도로 제거해야 합니다.
--->
+<!-- Publication details are in the header, article metadata, and final Citation section. -->
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="site-nav" aria-label="Main navigation">
   <div class="container nav-inner">
     <a class="wordmark" href="#top" aria-label="CoFA home">Co<span>FA</span></a>
-    <div class="nav-links"><a href="#method">Method</a><a href="#results">Results</a><a href="#contact">Contact</a><a href="#robustness">Robustness</a><a href="#analysis">Analysis</a><a href="#tasks">Demonstrations</a></div>
+    <div class="nav-links"><a href="#method">Method</a><a href="#results">Results</a><a href="#contact">Contact</a><a href="#robustness">Robustness</a><a href="#analysis">Analysis</a><a href="#tasks">Demonstrations</a><a href="#citation">Citation</a></div>
   </div>
 </nav>
 <main id="main-content">
   <section class="hero" id="top" aria-labelledby="paper-title">
     <div class="container">
-      <p class="eyebrow">Robot learning · Contact-rich manipulation</p>
+      <p class="eyebrow">AAAI 2027 &middot; Main Technical Track</p>
       <p class="project-name" aria-hidden="true">Co<span>FA</span></p>
       <h1 class="publication-title" id="paper-title"><span class="title-line">Cross-Conditioned Force-Action Flows</span> <span class="title-line">for Contact-Rich Manipulation</span></h1>
-      <p class="submission-label">Anonymous submission</p>
+      <div class="publication-authors" aria-label="Authors">
+        <span>Yejun Kim<sup>1</sup></span>
+        <span>Sunyub Kim<sup>1</sup></span>
+        <span>Chanyong Heo<sup>1</sup></span>
+        <span>Yusung Kim<sup>2*</sup></span>
+      </div>
+      <div class="affiliation">
+        <div class="departments">
+          <span><sup>1</sup> Department of Artificial Intelligence</span>
+          <span><sup>2</sup> Department of Computer Science and Engineering</span>
+        </div>
+        <span class="university">Sungkyunkwan University</span>
+      </div>
+      <p class="author-note"><sup>*</sup> Corresponding author</p>
       <div class="publication-links">
         <a id="paper-link" class="button primary" hidden target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M14 3H5v18h14V8l-5-5Z"/><path d="M14 3v5h5M8 12h8M8 16h8"/></svg>Paper</a>
         <a id="supplement-link" class="button" hidden target="_blank" rel="noopener noreferrer">Supplementary</a>
         <a class="button" href="#method">Explore the method <span aria-hidden="true">↓</span></a>
         <a class="button" href="#tasks">Watch demonstrations <span aria-hidden="true">↓</span></a>
+        <a class="button" href="#citation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c0-4 2-6 6-7v3c-2 .6-2.8 1.7-2.8 3H10v8H3zm11 0c0-4 2-6 6-7v3c-2 .6-2.8 1.7-2.8 3H21v8h-7z"/></svg>Cite</a>
       </div>
       <p class="hero-lead"><strong>Actions and their anticipated physical consequences, refined together.</strong> Separate action and future-F/T flows exchange information throughout generation.</p>
       <div class="highlights" aria-label="Main evaluation highlights">
@@ -226,19 +319,45 @@ COFA ANONYMOUS PAGE / 익명 페이지 수정 안내
       <p class="caption">Dark-environment and height-variation videos show selected successful CoFA rollouts. These individual examples illustrate behavior; aggregate performance for all policies is reported in the tables above. Success rates on standard-condition panels summarize 20 evaluation trials per policy and task.</p>
     </div>
   </section>
+
+  <section class="section" id="citation" aria-labelledby="citation-title">
+    <div class="container citation-panel">
+      <div class="bibtex-header">
+        <h2 id="citation-title">Citation</h2>
+        <div class="bibtex-actions">
+          <button class="button primary copy-button" id="copy-bibtex" type="button" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>
+            <span>Copy BibTeX</span>
+          </button>
+          <a class="button" id="download-bibtex" download="cofa.bib" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+            Download .bib
+          </a>
+        </div>
+      </div>
+      <p class="citation-note">Accepted at AAAI 2027. To appear in the <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>.</p>
+      <pre aria-label="BibTeX citation"><code id="bibtex">@inproceedings{kim2027cofa,
+  title     = {Cross-Conditioned Force-Action Flows for Contact-Rich Manipulation},
+  author    = {Kim, Yejun and Kim, Sunyub and Heo, Chanyong and Kim, Yusung},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}</code></pre>
+      <p class="clipboard-status" id="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
 </main>
-<footer class="footer"><div class="container footer-inner"><div><strong>CoFA</strong><p>Anonymous submission</p></div><p>Website template adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener noreferrer">Academic Project Page Template</a> and <a href="https://nerfies.github.io/" target="_blank" rel="noopener noreferrer">Nerfies</a>. Template license: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-SA 4.0</a>. These credits identify the website template, not the research authors.</p></div></footer>
+<footer class="footer"><div class="container footer-inner"><div class="project-credit"><strong>CoFA &middot; AAAI 2027</strong><p>Sungkyunkwan University</p></div><p>Website template adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener noreferrer">Academic Project Page Template</a> and <a href="https://nerfies.github.io/" target="_blank" rel="noopener noreferrer">Nerfies</a>. Template license: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-SA 4.0</a>. These credits identify the website template, not the research authors.</p></div></footer>
 <dialog class="figure-dialog" id="figure-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><p id="dialog-title">Figure</p><button type="button" id="close-figure" aria-label="Close enlarged figure">×</button></div><div class="dialog-image"><img id="dialog-image" alt=""></div></dialog>
 <script>
   /* ===== 링크 / 작업별 비교 영상 설정 =====
-     paperUrl과 supplementaryUrl은 익명 자료가 준비된 경우에만 입력하세요.
+     paperUrl과 supplementaryUrl에는 공개된 논문 및 부록 주소를 입력합니다.
      videos[TASK][MODEL].src: 영상 파일 상대 경로, caption: 배속/시행 설명.
      TASK = box, wipe, usb, bnc, dark_usb, dark_bnc, height_usb, height_bnc.
      기본 환경 MODEL = cofa, forcevla, forceflow. Dark/Height MODEL = cofa만 사용.
      예: videos.usb.cofa.src = "static/videos/usb/cofa.mp4"
      예: videos.dark_usb.cofa.src = "static/videos/dark/usb/cofa.mp4"
      예: videos.height_bnc.cofa.src = "static/videos/height/bnc/cofa.mp4"
-     개인 계정/연구실 주소 대신 익명 파일 경로를 사용하세요.
+     영상은 저장소의 static/videos 아래에 두고 기존 상대 경로를 유지합니다.
      빈 src는 영상 준비 중 칸을 표시합니다. 재생 실패 시 해당 칸으로 돌아갑니다.
   */
   const PAGE_CONFIG = {
@@ -310,6 +429,40 @@ COFA ANONYMOUS PAGE / 익명 페이지 수정 안내
     }
   };
   (() => {
+    // Both actions use the text displayed in the citation section.
+    const citation = document.getElementById("bibtex");
+    const copy = document.getElementById("copy-bibtex");
+    const download = document.getElementById("download-bibtex");
+    const status = document.getElementById("copy-status");
+    const bibtex = citation.textContent.trim();
+    download.href = "data:text/plain;charset=utf-8," + encodeURIComponent(bibtex + "\n");
+    download.hidden = false;
+    copy.hidden = false;
+    let resetTimer;
+    copy.addEventListener("click", async () => {
+      clearTimeout(resetTimer);
+      const label = copy.querySelector("span");
+      try {
+        await navigator.clipboard.writeText(bibtex);
+        label.textContent = "Copied!";
+        status.textContent = "BibTeX copied to clipboard.";
+        resetTimer = setTimeout(() => {
+          label.textContent = "Copy BibTeX";
+          status.textContent = "";
+        }, 2400);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(citation);
+        const selection = window.getSelection();
+        if (selection) {
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+        label.textContent = "Copy BibTeX";
+        status.textContent = "Copy the highlighted citation using your device’s Copy command, or download the .bib file.";
+      }
+    });
+
     const links = { "paper-link": PAGE_CONFIG.paperUrl, "supplement-link": PAGE_CONFIG.supplementaryUrl };
     Object.entries(links).forEach(([id, url]) => { const link = document.getElementById(id); link.hidden = !url; if (url) link.href = url; });
     document.querySelectorAll("[data-video-slot]").forEach(cell => {
