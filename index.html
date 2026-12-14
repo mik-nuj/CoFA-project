@@ -191,6 +191,17 @@
     .cofa-showcase .video-grid{grid-template-columns:1fr;max-width:360px}
     .cofa-showcase .video-heading{display:flex}
     @media(max-width:640px){.cofa-showcase .task-comparisons{grid-template-columns:1fr;max-width:394px}.cofa-showcase .task-heading{min-height:0}}
+    .hero .publication-links{align-items:center;gap:10px}
+    .hero .publication-links .button{min-height:44px;min-width:111px;padding:10px 18px}
+    .hero .publication-links .button svg{width:18px;height:18px;flex-shrink:0}
+    .hero .publication-links .button:not(.primary):hover{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+    .hero .publication-links .button.primary:hover{background:#143963}
+    @media(max-width:560px){
+      .hero .publication-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-width:340px;margin-inline:auto}
+      .hero .publication-links .button{font-size:14px;min-width:0;padding:10px 8px}
+      .hero .publication-links #supplement-link{grid-column:1 / -1}
+    }
+    @media print{.hero .publication-links{display:none!important}}
   </style>
 </head>
 <body>
@@ -199,7 +210,7 @@
 <nav class="site-nav" aria-label="Main navigation">
   <div class="container nav-inner">
     <a class="wordmark" href="#top" aria-label="CoFA home">Co<span>FA</span></a>
-    <div class="nav-links"><a href="#method">Method</a><a href="#results">Results</a><a href="#contact">Contact</a><a href="#robustness">Robustness</a><a href="#analysis">Analysis</a><a href="#tasks">Demonstrations</a><a href="#citation">Citation</a></div>
+    <div class="nav-links"><a href="#method">Method</a><a href="#results">Results</a><a href="#contact">Contact</a><a href="#robustness">Robustness</a><a href="#analysis">Analysis</a><a href="#tasks">Videos</a><a href="#citation">Citation</a></div>
   </div>
 </nav>
 <main id="main-content">
@@ -222,13 +233,21 @@
         <span class="university">Sungkyunkwan University</span>
       </div>
       <p class="author-note"><sup>*</sup> Corresponding author</p>
-      <div class="publication-links">
-        <a id="paper-link" class="button primary" hidden target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M14 3H5v18h14V8l-5-5Z"/><path d="M14 3v5h5M8 12h8M8 16h8"/></svg>Paper</a>
+      <nav class="publication-links" aria-label="Paper resources">
+        <a id="paper-link" class="button primary" href="https://openreview.net/forum?id=9dVAWYcdA0" target="_blank" rel="noopener noreferrer" title="OpenReview · AAAI 2027 paper #6171">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H5v18h14V8l-5-5Z"/><path d="M14 3v5h5M8.5 12h7M8.5 16h5"/></svg>Paper
+        </a>
+        <a id="code-link" class="button" href="https://github.com/mik-nuj/CoFA" target="_blank" rel="noopener noreferrer" title="CoFA repository on GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 7-5 5 5 5M16.5 7l5 5-5 5M14 4l-4 16"/></svg>Code
+        </a>
+        <a id="videos-link" class="button" href="#tasks" title="Watch the robot demonstrations">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke-width="1.3"/></svg>Videos
+        </a>
+        <a class="button" id="cite-link" href="#citation" title="Copy or download BibTeX">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c0-4 2-6 6-7v3c-2 .6-2.8 1.7-2.8 3H10v8H3zm11 0c0-4 2-6 6-7v3c-2 .6-2.8 1.7-2.8 3H21v8h-7z"/></svg>Cite
+        </a>
         <a id="supplement-link" class="button" hidden target="_blank" rel="noopener noreferrer">Supplementary</a>
-        <a class="button" href="#method">Explore the method <span aria-hidden="true">↓</span></a>
-        <a class="button" href="#tasks">Watch demonstrations <span aria-hidden="true">↓</span></a>
-        <a class="button" href="#citation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c0-4 2-6 6-7v3c-2 .6-2.8 1.7-2.8 3H10v8H3zm11 0c0-4 2-6 6-7v3c-2 .6-2.8 1.7-2.8 3H21v8h-7z"/></svg>Cite</a>
-      </div>
+      </nav>
       <p class="hero-lead"><strong>Actions and their anticipated physical consequences, refined together.</strong> Separate action and future-F/T flows exchange information throughout generation.</p>
       <div class="highlights" aria-label="Main evaluation highlights">
         <div class="highlight"><strong>82.5%</strong><span>Average task success</span></div>
@@ -350,7 +369,8 @@
 <dialog class="figure-dialog" id="figure-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><p id="dialog-title">Figure</p><button type="button" id="close-figure" aria-label="Close enlarged figure">×</button></div><div class="dialog-image"><img id="dialog-image" alt=""></div></dialog>
 <script>
   /* ===== 링크 / 작업별 비교 영상 설정 =====
-     paperUrl과 supplementaryUrl에는 공개된 논문 및 부록 주소를 입력합니다.
+     논문 주소를 바꾸려면 위의 id="paper-link" 요소에서 href와 title을 수정합니다.
+     부록 공개 후 supplementaryUrl에 URL 또는 저장소 내 상대 경로를 입력합니다.
      videos[TASK][MODEL].src: 영상 파일 상대 경로, caption: 배속/시행 설명.
      TASK = box, wipe, usb, bnc, dark_usb, dark_bnc, height_usb, height_bnc.
      기본 환경 MODEL = cofa, forcevla, forceflow. Dark/Height MODEL = cofa만 사용.
@@ -361,7 +381,6 @@
      빈 src는 영상 준비 중 칸을 표시합니다. 재생 실패 시 해당 칸으로 돌아갑니다.
   */
   const PAGE_CONFIG = {
-    paperUrl: "",
     supplementaryUrl: "",
     teaserUrl: "",
     teaserCaption: "",
@@ -463,8 +482,15 @@
       }
     });
 
-    const links = { "paper-link": PAGE_CONFIG.paperUrl, "supplement-link": PAGE_CONFIG.supplementaryUrl };
-    Object.entries(links).forEach(([id, url]) => { const link = document.getElementById(id); link.hidden = !url; if (url) link.href = url; });
+    const supplement = document.getElementById("supplement-link");
+    if (PAGE_CONFIG.supplementaryUrl) {
+      supplement.href = PAGE_CONFIG.supplementaryUrl;
+      supplement.hidden = false;
+    }
+    // An offline copy of the page can use the videos already hosted on GitHub Pages.
+    const videoBase = location.protocol === "file:"
+      ? document.querySelector('link[rel="canonical"]').href
+      : document.baseURI;
     document.querySelectorAll("[data-video-slot]").forEach(cell => {
       const config = PAGE_CONFIG.videos[cell.dataset.task]?.[cell.dataset.model];
       if (!config?.src) return;
@@ -480,7 +506,7 @@
       };
       video.addEventListener("error", showUnavailable, { once: true });
       video.addEventListener("loadedmetadata", () => { video.hidden = false; placeholder.hidden = true; caption.hidden = !config.caption; }, { once: true });
-      video.src = config.src;
+      video.src = new URL(config.src, videoBase).href;
       video.preload = "metadata";
       video.hidden = false;
       placeholder.hidden = true;
