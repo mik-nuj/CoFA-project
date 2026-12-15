@@ -247,6 +247,10 @@
     .diagnostics table{min-width:490px}
     .diagnostics p+p{margin-top:12px}
     @media(max-width:670px){.protocol-list{display:block}.protocol-list dt{margin:12px 0 2px}}
+    .resource-terms{margin:12px auto 0;color:var(--muted);font-size:13px;line-height:1.6;text-wrap:balance}
+    .resource-terms a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+    .resource-terms a:hover{color:var(--ink)}
+    .resource-terms+.hero-lead{margin-top:18px}
     @media print{.hero .publication-links{display:none!important}}
   </style>
 </head>
@@ -280,7 +284,7 @@
         <a id="paper-link" class="button primary" href="CoFA.pdf?v=1ae734c54564" target="_blank" rel="noopener noreferrer" type="application/pdf" title="Open the AAAI 2027 camera-ready paper (PDF)">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H5v18h14V8l-5-5Z"/><path d="M14 3v5h5M8.5 12h7M8.5 16h5"/></svg>Paper
         </a>
-        <a id="code-link" class="button" href="https://github.com/mik-nuj/CoFA" target="_blank" rel="noopener noreferrer" title="CoFA repository on GitHub">
+        <a id="code-link" class="button" aria-describedby="code-data-terms" href="https://github.com/mik-nuj/CoFA" target="_blank" rel="noopener noreferrer" title="CoFA repository on GitHub">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 7-5 5 5 5M16.5 7l5 5-5 5M14 4l-4 16"/></svg>Code
         </a>
         <a id="videos-link" class="button" href="#tasks" title="Watch the robot demonstrations">
@@ -291,6 +295,11 @@
         </a>
         <a id="supplement-link" class="button" hidden target="_blank" rel="noopener noreferrer">Supplementary</a>
       </nav>
+      <p class="resource-terms" id="code-data-terms">
+        <a href="https://github.com/mik-nuj/CoFA/blob/main/LICENSE">CoFA code</a> and
+        <a href="https://github.com/mik-nuj/CoFA/blob/main/data/LICENSE">USB example data</a>
+        are available for noncommercial research and education only.
+      </p>
       <p class="hero-lead"><strong>CoFA generates robot actions and a future force/torque latent together.</strong> At each step, the two flows use each other’s current estimates to refine their outputs.</p>
       <div class="highlights" aria-label="Main evaluation highlights">
         <div class="highlight"><strong>82.5%</strong><span>Average task success</span></div>

@@ -8,6 +8,10 @@ Suwon, Republic of Korea · AAAI 2027 Main Technical Track
 
 [Paper (PDF)](https://mik-nuj.github.io/CoFA-project/CoFA.pdf?v=1ae734c54564) · [Code](https://github.com/mik-nuj/CoFA) · [Project page](https://mik-nuj.github.io/CoFA-project/) · [Demonstrations](https://mik-nuj.github.io/CoFA-project/#tasks) · [Citation](https://mik-nuj.github.io/CoFA-project/#citation)
 
+## Code and data licenses
+
+The [original CoFA code](https://github.com/mik-nuj/CoFA/blob/main/LICENSE) and [USB example data](https://github.com/mik-nuj/CoFA/blob/main/data/LICENSE) are available for noncommercial research and education. See the [terms and exceptions](https://github.com/mik-nuj/CoFA#license) for commercial use, redistribution and third-party components. These terms apply only to the covered code and data.
+
 ## Citation
 
 Accepted at AAAI 2027. To appear in the *Proceedings of the AAAI Conference on Artificial Intelligence*.
