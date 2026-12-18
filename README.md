@@ -2,11 +2,13 @@
 
 **Cross-Conditioned Force-Action Flows for Contact-Rich Manipulation**
 
-Yejun Kim, Sunyub Kim, Chanyong Heo, and Yusung Kim (corresponding author)  
-Department of Artificial Intelligence, Sungkyunkwan University  
-Suwon, Republic of Korea · AAAI 2027 Main Technical Track
+Yejun Kim<sup>1</sup>, Sunyub Kim<sup>1</sup>, Chanyong Heo<sup>1</sup>, Yusung Kim<sup>1,2&#42;</sup><br>
+<sup>1</sup> Department of Artificial Intelligence, Sungkyunkwan University &nbsp; <sup>2</sup> PLAIF<br>
+<sup>&#42;</sup> Corresponding author
 
-[Paper (PDF)](https://mik-nuj.github.io/CoFA-project/CoFA.pdf?v=1ae734c54564) · [Code](https://github.com/mik-nuj/CoFA) · [Project page](https://mik-nuj.github.io/CoFA-project/) · [Demonstrations](https://mik-nuj.github.io/CoFA-project/#tasks) · [Citation](https://mik-nuj.github.io/CoFA-project/#citation)
+AAAI 2027 Main Technical Track
+
+[Paper (PDF)](https://mik-nuj.github.io/CoFA-project/CoFA.pdf?v=4dd4dc76d7c1) · [Code](https://github.com/mik-nuj/CoFA) · [Project page](https://mik-nuj.github.io/CoFA-project/) · [Demonstrations](https://mik-nuj.github.io/CoFA-project/#tasks) · [Citation](https://mik-nuj.github.io/CoFA-project/#citation)
 
 ## Code and data licenses
 

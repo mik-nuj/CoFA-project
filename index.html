@@ -16,9 +16,14 @@
   <meta name="twitter:description" content="Separate action and future-F/T flows, coupled throughout generation.">
   <meta name="citation_title" content="Cross-Conditioned Force-Action Flows for Contact-Rich Manipulation">
   <meta name="citation_author" content="Yejun Kim">
+  <meta name="citation_author_institution" content="Department of Artificial Intelligence, Sungkyunkwan University">
   <meta name="citation_author" content="Sunyub Kim">
+  <meta name="citation_author_institution" content="Department of Artificial Intelligence, Sungkyunkwan University">
   <meta name="citation_author" content="Chanyong Heo">
+  <meta name="citation_author_institution" content="Department of Artificial Intelligence, Sungkyunkwan University">
   <meta name="citation_author" content="Yusung Kim">
+  <meta name="citation_author_institution" content="Department of Artificial Intelligence, Sungkyunkwan University">
+  <meta name="citation_author_institution" content="PLAIF">
   <meta name="citation_conference_title" content="Forty-First AAAI Conference on Artificial Intelligence">
   <meta name="citation_publication_date" content="2027">
   <meta name="citation_pdf_url" content="https://mik-nuj.github.io/CoFA-project/CoFA.pdf">
@@ -45,7 +50,11 @@
         "name": "Yejun Kim",
         "affiliation": {
           "@type": "CollegeOrUniversity",
-          "name": "Sungkyunkwan University"
+          "name": "Sungkyunkwan University",
+          "department": {
+            "@type": "Organization",
+            "name": "Department of Artificial Intelligence"
+          }
         }
       },
       {
@@ -53,7 +62,11 @@
         "name": "Sunyub Kim",
         "affiliation": {
           "@type": "CollegeOrUniversity",
-          "name": "Sungkyunkwan University"
+          "name": "Sungkyunkwan University",
+          "department": {
+            "@type": "Organization",
+            "name": "Department of Artificial Intelligence"
+          }
         }
       },
       {
@@ -61,16 +74,30 @@
         "name": "Chanyong Heo",
         "affiliation": {
           "@type": "CollegeOrUniversity",
-          "name": "Sungkyunkwan University"
+          "name": "Sungkyunkwan University",
+          "department": {
+            "@type": "Organization",
+            "name": "Department of Artificial Intelligence"
+          }
         }
       },
       {
         "@type": "Person",
         "name": "Yusung Kim",
-        "affiliation": {
-          "@type": "CollegeOrUniversity",
-          "name": "Sungkyunkwan University"
-        }
+        "affiliation": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Sungkyunkwan University",
+            "department": {
+              "@type": "Organization",
+              "name": "Department of Artificial Intelligence"
+            }
+          },
+          {
+            "@type": "Organization",
+            "name": "PLAIF"
+          }
+        ]
       }
     ],
     "isPartOf": {
@@ -102,7 +129,6 @@
     .publication-authors sup,.affiliation sup,.author-note sup{color:var(--blue);font-weight:700;font-size:.7em;vertical-align:super;line-height:0}
     .affiliation{line-height:1.55;margin:10px auto 0}
     .affiliation .departments{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 22px;font-size:14px}
-    .affiliation .university{display:block;margin-top:3px;color:var(--ink);font-weight:600;font-size:16px}
     .author-note{font-size:12px;color:var(--muted);line-height:1.5;margin:4px 0 0}
     .bibtex-header{flex-wrap:wrap;gap:14px}
     .bibtex-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
@@ -123,7 +149,6 @@
     @media(max-width:570px){
       .publication-authors{display:grid;grid-template-columns:auto auto;gap:5px 22px;font-size:16px}
       .affiliation .departments{font-size:13px;line-height:1.45;gap:3px;text-wrap:balance}
-      .affiliation .university{font-size:15px;margin-top:6px}
       .publication-title{text-wrap:balance}
       .hero .publication-links{gap:8px}
       .hero .button{padding:9px 12px;font-size:13px}
@@ -270,18 +295,20 @@
       <p class="project-name" aria-hidden="true">Co<span>FA</span></p>
       <h1 class="publication-title" id="paper-title"><span class="title-line">Cross-Conditioned Force-Action Flows</span> <span class="title-line">for Contact-Rich Manipulation</span></h1>
       <div class="publication-authors" aria-label="Authors">
-        <span>Yejun Kim</span>
-        <span>Sunyub Kim</span>
-        <span>Chanyong Heo</span>
-        <span>Yusung Kim<sup>*</sup></span>
+        <span>Yejun Kim<sup>1</sup></span>
+        <span>Sunyub Kim<sup>1</sup></span>
+        <span>Chanyong Heo<sup>1</sup></span>
+        <span>Yusung Kim<sup>1,2*</sup></span>
       </div>
       <div class="affiliation">
-        <div class="departments"><span>Department of Artificial Intelligence, Sungkyunkwan University</span></div>
-        <span class="university">Suwon, Republic of Korea</span>
+        <div class="departments">
+          <span><sup>1</sup> Department of Artificial Intelligence, Sungkyunkwan University</span>
+          <span><sup>2</sup> PLAIF</span>
+        </div>
       </div>
       <p class="author-note"><sup>*</sup> Corresponding author</p>
       <nav class="publication-links" aria-label="Paper resources">
-        <a id="paper-link" class="button primary" href="CoFA.pdf?v=1ae734c54564" target="_blank" rel="noopener noreferrer" type="application/pdf" title="Open the AAAI 2027 camera-ready paper (PDF)">
+        <a id="paper-link" class="button primary" href="CoFA.pdf?v=4dd4dc76d7c1" target="_blank" rel="noopener noreferrer" type="application/pdf" title="Open the AAAI 2027 camera-ready paper (PDF)">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H5v18h14V8l-5-5Z"/><path d="M14 3v5h5M8.5 12h7M8.5 16h5"/></svg>Paper
         </a>
         <a id="code-link" class="button" aria-describedby="code-data-terms" href="https://github.com/mik-nuj/CoFA" target="_blank" rel="noopener noreferrer" title="CoFA repository on GitHub">
@@ -573,7 +600,7 @@
     <p>This work was partly supported by the National Research Foundation of Korea (NRF) (No. RS-2024-00348376), by the Institute of Information &amp; Communications Technology Planning &amp; Evaluation (IITP) (No. RS-2025-02218768, No. RS-2019-II190421), by the National IT Industry Promotion Agency (NIPA) (No. RS-2026-25621569), and by the Industrial Technology Innovation Program (No. RS-2025-25448266) funded by the Korea government (MSIT), the Ministry of Trade, Industry &amp; Energy (MOTIE) and Korea Evaluation Institute of Industrial Technology (KEIT). We also gratefully acknowledge the technical support provided by PLAIF.</p>
   </section>
 </main>
-<footer class="footer"><div class="container footer-inner"><div class="project-credit"><strong>CoFA &middot; AAAI 2027</strong><p>Sungkyunkwan University</p></div><p>Website template adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener noreferrer">Academic Project Page Template</a> and <a href="https://nerfies.github.io/" target="_blank" rel="noopener noreferrer">Nerfies</a>. Template license: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-SA 4.0</a>. These credits identify the website template, not the research authors.</p></div></footer>
+<footer class="footer"><div class="container footer-inner"><div class="project-credit"><strong>CoFA &middot; AAAI 2027</strong><p>Sungkyunkwan University &middot; PLAIF</p></div><p>Website template adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener noreferrer">Academic Project Page Template</a> and <a href="https://nerfies.github.io/" target="_blank" rel="noopener noreferrer">Nerfies</a>. Template license: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-SA 4.0</a>. These credits identify the website template, not the research authors.</p></div></footer>
 <dialog class="figure-dialog" id="figure-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><p id="dialog-title">Figure</p><button type="button" id="close-figure" aria-label="Close enlarged figure">×</button></div><div class="dialog-image"><img id="dialog-image" alt=""></div></dialog>
 <script>
   /* ===== 링크 / 작업별 비교 영상 설정 =====
